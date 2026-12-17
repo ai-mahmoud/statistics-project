@@ -1,0 +1,14 @@
+n = 60
+mean = 13.7405  variance = 9.8429  p_hat = 0.4833
+
+Part 1: 95% confidence intervals
+Mean:       Lower = 12.93  Upper = 14.551
+Variance:   Lower = 7.072  Upper = 14.642
+Proportion: Lower = 0.357  Upper = 0.61
+
+Part 2: hypothesis tests, alpha = 0.05
+Mean:       H0: mu = 12       t = 4.297  p-value = 0.0001  -> Reject H0 (significant)
+Variance:   H0: sigma^2 = 9   chi2 = 64.525  p-value = 0.5792  -> Fail to reject H0 (not significant)
+Proportion: H0: p = 0.5       z = -0.258  p-value = 0.7963  -> Fail to reject H0 (not significant)
+
+Graphs saved in the figures folder.
